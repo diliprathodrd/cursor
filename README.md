@@ -46,6 +46,7 @@ _(No frameworks or libraries used)_
 cursor/
 ├── index.html
 ├── style.css
+├── screenshots/
 ├── assets/
 │ ├── companies/
 │ ├── fonts/
