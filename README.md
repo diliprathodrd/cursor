@@ -8,10 +8,10 @@ The goal of this project was to practice modern HTML, CSS, and layout techniques
 
 ## 📌 About the Project
 
-- 🔹 Clone of the official **Cursor AI** landing page
-- 🔹 Built purely for **learning and practice purposes**
-- 🔹 Focused on layout, typography, colors, spacing, and responsiveness
-- 🔹 No backend or business logic involved
+🔹 Clone of the official **Cursor AI** landing page
+🔹 Built purely for **learning and practice purposes**
+🔹 Focused on layout, typography, colors, spacing, and responsiveness
+🔹 No backend or business logic involved
 
 > ⚠️ This is **not an official Cursor project**. All branding and design credit goes to the original Cursor team.
 
@@ -43,6 +43,7 @@ _(No frameworks or libraries used)_
 
 ## 📂 Project Structure
 
+```
 cursor/
 ├── index.html
 ├── style.css
@@ -54,6 +55,7 @@ cursor/
 │ ├── testimonials/
 │ └── use-cases/
 └── README.md
+```
 
 ---
 
@@ -76,4 +78,5 @@ cursor/
 ![alt text](./screenshots/image-3.png)
 
 ## 🌐 Deplyed Link
+
 https://www.diliprathod.in/cursor
